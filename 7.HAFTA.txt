@@ -1,0 +1,3 @@
+SELECT        discount, list_price
+FROM            sales.order_items
+WHERE        (list_price > 2500)
